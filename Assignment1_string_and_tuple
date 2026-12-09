@@ -1,0 +1,75 @@
+
+string1 = "Hello "
+string2 = input("Enter your name: ")
+
+result = string1 + string2
+print("Concatenated string:", result)
+
+string3 = ", welcome to Python programming"
+result = result + string3
+
+print("Final output:", result)
+
+#2. String Slicing and Indexing:
+
+# a. Print the first character
+print("First character:", result[0])
+
+# b. Print the last character
+print("Last character:", result[-1])
+
+# c. Print the first 5 characters
+print("First 5 characters:", result[:5])
+
+# d. Print the last 11 characters
+print("Last 11 characters:", result[-11:])
+
+# e. Print the string in reverse
+print("Reversed string:", result[::-1])
+
+# f. Print the word Python using slicing
+index = result.index("Python")
+print("Word Python:", result[index:index+6])
+
+# 3. String Methods:
+
+strM = "Python beginner tutorial"
+
+# a. Convert the sentence to uppercase
+print("Uppercase:", strM.upper())
+
+# b. Convert the sentence to lowercase
+print("Lowercase:", strM.lower())
+
+# c. Capitalize the first letter of the sentence
+print("Capitalize:", strM.capitalize())
+
+# d. Count the occurrences of character 't'
+print("Count of 't':", strM.count('t'))
+
+# e. Replace Python with Machine Learning
+print("After replacement:", strM.replace("Python", "Machine Learning"))
+
+# Tuples (Creation, Modification and Access)
+
+# Creating the first tuple
+t1 = (10, 20, 30)
+
+# Creating the second tuple
+t2 = (40, 50, 60)
+
+# a. Concatenate the two tuples
+t_combine = t1 + t2
+print("Combined tuple:", t_combine)
+
+# b. Repeat the elements 3 times
+print("Repeated tuple:", t_combine * 3)
+
+# c. Access the 3rd element
+print("3rd element:", t_combine[2])
+
+# d. Access the first three elements
+print("First three elements:", t_combine[:3])
+
+# e. Access the last three elements
+print("Last three elements:", t_combine[-3:])
